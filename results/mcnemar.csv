@@ -1,0 +1,12 @@
+A,B,"A right, B wrong","B right, A wrong",diff B-A (pp),p
+d_resnet50,d_swin_t,113,157,1.2,0.008750220575512809
+d_efficientnet_b0,d_swin_t,114,165,1.39,0.0026942931730256523
+d_efficientnet_b0,d_resnet50,136,143,0.19,0.7195078635236153
+b_resnet50_pretrained,c_resnet50,133,153,0.55,0.26119206006531126
+b_efficientnet_b0_pretrained,c_efficientnet_b0,101,81,-0.55,0.1588333322724198
+b_swin_t_pretrained,c_swin_t,115,164,1.34,0.003976998374606592
+c_resnet50,d_resnet50,110,125,0.41,0.36113543690088745
+c_efficientnet_b0,d_efficientnet_b0,58,82,0.65,0.05152356858162233
+c_swin_t,d_swin_t,98,110,0.33,0.4457122209928531
+b_resnet50_random,b_swin_t_random,364,535,4.66,1.2974346198433428e-08
+b_efficientnet_b0_random,b_swin_t_random,301,510,5.7,2.0712097384994896e-13
